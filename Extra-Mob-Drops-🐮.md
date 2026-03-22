@@ -1,6 +1,6 @@
 Extra Steps will introduce many new Loot Drops from animals that have to be processed to get the expected drops Leather and Wool.
 
-## New Hides & Pelts
+## Hides & Pelts
 `Cow  | Pig  | Equine | Llama`
 
 <img width="48" height="48" alt="raw_cow_hide" src="https://github.com/user-attachments/assets/e0be2dd9-2604-4c97-9c06-dbc5539aae5c"/>
@@ -9,7 +9,7 @@ Extra Steps will introduce many new Loot Drops from animals that have to be proc
 <img width="48" height="48" alt="raw_llama_hide" src="https://github.com/user-attachments/assets/a1875196-aa6d-46dc-909b-fe6cbf15c31f"/>
 
 
-## New Wool
+## Wool
 
 Sheep become a bit more unique by alternating the wool drop depending on if it gets killed or sheared
 
