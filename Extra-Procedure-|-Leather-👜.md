@@ -2,7 +2,7 @@ Every type of [Raw Hide and Raw Pelt](https://github.com/FireI3laze/Extra-Steps-
 
 ## Scraping <img width="24" height="24" alt="stone_sword" src="https://github.com/user-attachments/assets/374764b0-1fc6-4d0f-a57f-d3619aa42849" /><img width="24" height="24" alt="stone_axe" src="https://github.com/user-attachments/assets/42b09071-0673-42f3-bfc4-bc3cfd5b1a59" />
 
-Raw Hide and Pelt<img width="16" height="16" alt="raw_hide" src="https://github.com/user-attachments/assets/0ad56b16-f335-41dd-b2ad-6692aed6fe7a" />
+Raw Hide and Pelt<img width="20" height="20" alt="raw_hide" src="https://github.com/user-attachments/assets/0ad56b16-f335-41dd-b2ad-6692aed6fe7a" />
 must first be placed on a 
 Drying Rack<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" />.
 By interacting with it using a 
@@ -11,7 +11,7 @@ or an
 Axe<img width="20" height="20" alt="stone_axe" src="https://github.com/user-attachments/assets/42b09071-0673-42f3-bfc4-bc3cfd5b1a59" />,
 it will be processed into Scraped Hide<img width="20" height="20" alt="scraped_hide" src="https://github.com/user-attachments/assets/09262c76-350c-40e9-8c01-71471f08f164" /> 
 
-## Washing <img width="24" height="24" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" /><img width="20" height="20" alt="lye_water_bucket - Kopie" src="https://github.com/user-attachments/assets/83bb853e-cceb-463e-862a-a711f1fcfa0e" />
+## Washing <img width="24" height="24" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" /><img width="24" height="24" alt="lye_water_bucket - Kopie" src="https://github.com/user-attachments/assets/83bb853e-cceb-463e-862a-a711f1fcfa0e" />
 
 
 Scraped Hide<img width="20" height="20" alt="scraped_hide" src="https://github.com/user-attachments/assets/09262c76-350c-40e9-8c01-71471f08f164" /> 
