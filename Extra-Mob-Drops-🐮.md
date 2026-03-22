@@ -7,6 +7,4 @@ To obtain Leather, you now have to collect Raw Hide and Raw Pelt from various an
 
 Sheep become a bit more unique by alternating the wool drop depending on if it gets killed or sheared
 
-(Image)
-Sheep + Sword -> Crumbled Wool
-Sheep + Axe -> Raw Wool
+<img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/b7f45650-510e-4a52-9aec-949df5ee89d5" />
