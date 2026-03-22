@@ -1,6 +1,5 @@
-Extra Steps will introduce many new Loot Drops from animals that have to be processed to get the expected drops Leather and Wool.
-
 ## Hides & Pelts
+To obtain Leather, you now have to collect Raw Hide and Raw Pelt from various animals
 <img width="750" height="250" alt="image" src="https://github.com/user-attachments/assets/e5ae0e21-2b65-4ed8-ba21-b866883f2861"/>
 
 
