@@ -13,10 +13,28 @@ Lye Water Cauldron <img width="20" height="20" alt="cauldron" src="https://githu
 
 ## Drying<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" />
 
-Placing the Wet Wool on the 
+Placing the 
+Wet Wool<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/14c63c54-f015-46e5-b7ef-e68e81ee1328" />
+on the 
 Drying Rack<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" /> 
 will begin the drying process. Depending on weather, time, and biome, the hide will gradually dry and become
 Fibered Wool<img width="20" height="20" alt="fibered_wool" src="https://github.com/user-attachments/assets/0d40cedc-d71f-4b25-9534-e45d7c7598a2" />
 
 ## Brushing <img width="24" height="24" alt="wool_brush" src="https://github.com/user-attachments/assets/b19b5c06-16d6-4bb8-be1f-ae1402be7895" />
-To 
+To brush the obtained
+Fibered Wool<img width="20" height="20" alt="fibered_wool" src="https://github.com/user-attachments/assets/0d40cedc-d71f-4b25-9534-e45d7c7598a2" />
+you have to interact with a
+Wool Brush<img width="20" height="20" alt="wool_brush" src="https://github.com/user-attachments/assets/ed9da089-0d55-4958-9427-3f951a181de0" />
+while it is in a 
+Drying Rack<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" />.
+This will turn it into
+Brushed Wool<img width="20" height="20" alt="brushed_wool" src="https://github.com/user-attachments/assets/59757fa4-6377-4fe5-b80d-4e80c2d65cf3" />
+
+Note: This process may take a few seconds, so hold the interaction button!
+
+## Compressing <img width="24" height="24" alt="basket" src="https://github.com/user-attachments/assets/e3dd3c51-d2f3-43b0-88c1-f949a711afa7" />
+Finally you can put the acquired 
+Brushed Wool<img width="20" height="20" alt="brushed_wool" src="https://github.com/user-attachments/assets/59757fa4-6377-4fe5-b80d-4e80c2d65cf3" />
+into a 
+Basket<img width="20" height="20" alt="basket" src="https://github.com/user-attachments/assets/e3dd3c51-d2f3-43b0-88c1-f949a711afa7" />.
+Jumping on it compresses the content to a Wool Block
