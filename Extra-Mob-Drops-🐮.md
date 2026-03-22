@@ -10,6 +10,8 @@ Extra Steps will introduce many new Loot Drops from animals that have to be proc
 
 `Wolf | Fox | Panda | Polar Bear`
 
+(Images)
+
 ## Wool
 
 Sheep become a bit more unique by alternating the wool drop depending on if it gets killed or sheared
