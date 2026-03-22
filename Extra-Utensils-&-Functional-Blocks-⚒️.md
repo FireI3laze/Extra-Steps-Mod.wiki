@@ -29,3 +29,7 @@ The brush is used to smooth out fibered wool when it is placed on a drying rack.
 The basket is used in the final stage of wool processing. Brushed wool can be placed inside, and by the player’s interaction with it, it is compressed into a wool block.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1884d5f8-f657-423a-a660-91fecddcd5da" />
+
+## 
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/072828ad-d09a-4fc3-b67f-097595c84bcd" />
