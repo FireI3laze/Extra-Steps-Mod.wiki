@@ -25,7 +25,7 @@ that contains the
 color<img width="20" height="20" alt="red_dye" src="https://github.com/user-attachments/assets/7dcf434d-d401-4888-8be2-cb61a3d14472" />
 you mixed.
 
-<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/2e2f4380-f4fa-4e92-87d6-a42d38753627" />
-<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/012ae71d-e7e7-4907-931e-32ad0ce02661" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2e2f4380-f4fa-4e92-87d6-a42d38753627" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/012ae71d-e7e7-4907-931e-32ad0ce02661" />
 
 
