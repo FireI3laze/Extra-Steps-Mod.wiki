@@ -1,7 +1,7 @@
 [Crumbled Wool](https://github.com/FireI3laze/Extra-Steps-Mod/wiki/Extra-Mob-Drops-🐮)
 <img width="20" height="20" alt="crumbled_wool" src="https://github.com/user-attachments/assets/b0f739b9-49a8-4b01-99e2-d3841262bc43" />
- has to be crafted with a Shears
-<img width="20" height="20" alt="shears" src="https://github.com/user-attachments/assets/cc729d82-2745-4482-92a9-157ec3aac1d8" /> 
+ has to be crafted with a 
+Shears<img width="20" height="20" alt="shears" src="https://github.com/user-attachments/assets/cc729d82-2745-4482-92a9-157ec3aac1d8" /> 
 into [Raw Wool](https://github.com/FireI3laze/Extra-Steps-Mod/wiki/Extra-Mob-Drops-🐮)<img width="20" height="20" alt="raw_wool" src="https://github.com/user-attachments/assets/55a532df-a87e-4937-8031-79c44be5421b" />, which can then be processed further
 
 ## Washing <img width="24" height="24" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" /><img width="20" height="20" alt="lye_water_bucket - Kopie" src="https://github.com/user-attachments/assets/83bb853e-cceb-463e-862a-a711f1fcfa0e" />
@@ -38,3 +38,14 @@ Brushed Wool<img width="20" height="20" alt="brushed_wool" src="https://github.c
 into a 
 Basket<img width="20" height="20" alt="basket" src="https://github.com/user-attachments/assets/e3dd3c51-d2f3-43b0-88c1-f949a711afa7" />.
 Jumping on it compresses the content to a Wool Block
+
+## Crafting <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/aa4cc069-78cb-4d28-822a-53accd2f00ec" />
+If you prefer 
+Strings<img width="20" height="20" alt="string" src="https://github.com/user-attachments/assets/c37b1de1-1032-4775-a077-a928192233ab" />
+you can instead craft the
+Fibered Wool<img width="20" height="20" alt="fibered_wool" src="https://github.com/user-attachments/assets/0d40cedc-d71f-4b25-9534-e45d7c7598a2" />
+with a
+Shears<img width="20" height="20" alt="shears" src="https://github.com/user-attachments/assets/cc729d82-2745-4482-92a9-157ec3aac1d8" /> 
+at the cost of some durability
+into
+Strings<img width="20" height="20" alt="string" src="https://github.com/user-attachments/assets/c37b1de1-1032-4775-a077-a928192233ab" />
