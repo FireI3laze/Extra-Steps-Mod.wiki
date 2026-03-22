@@ -29,3 +29,6 @@ Drying Rack<img width="20" height="20" alt="image" src="https://github.com/user-
 once more will begin the drying process. Depending on weather, time, and biome, the hide will gradually dry and become 
 Leather<img width="20" height="20" alt="leather" src="https://github.com/user-attachments/assets/e13354f8-5170-4055-8faf-2aeaddc7215b" />
 
+## 
+
+<img width="747" height="491" alt="image" src="https://github.com/user-attachments/assets/795c96ef-5697-4452-8c13-941e63e192fb" />
