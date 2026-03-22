@@ -8,6 +8,7 @@ Extra Steps will introduce many new Loot Drops from animals that have to be proc
 <img width="48" height="48" alt="raw_equine_hide" src="https://github.com/user-attachments/assets/c54e9cdc-b3f2-4c23-96a4-0bb05dec1255"/>
 <img width="48" height="48" alt="raw_llama_hide" src="https://github.com/user-attachments/assets/a1875196-aa6d-46dc-909b-fe6cbf15c31f"/>
 
+`Wolf | Fox | Panda | Polar Bear`
 
 ## Wool
 
