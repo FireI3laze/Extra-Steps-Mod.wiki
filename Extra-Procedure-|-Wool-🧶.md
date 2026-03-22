@@ -1,16 +1,22 @@
 [Crumbled Wool](https://github.com/FireI3laze/Extra-Steps-Mod/wiki/Extra-Mob-Drops-🐮)
 <img width="20" height="20" alt="crumbled_wool" src="https://github.com/user-attachments/assets/b0f739b9-49a8-4b01-99e2-d3841262bc43" />
- has to be crafted with a Shears into Raw Wool<img width="16" height="16" alt="raw_wool" src="https://github.com/user-attachments/assets/55a532df-a87e-4937-8031-79c44be5421b" />, which can then be processed further
+ has to be crafted with a Shears
+<img width="20" height="20" alt="shears" src="https://github.com/user-attachments/assets/cc729d82-2745-4482-92a9-157ec3aac1d8" /> 
+into [Raw Wool](https://github.com/FireI3laze/Extra-Steps-Mod/wiki/Extra-Mob-Drops-🐮)<img width="20" height="20" alt="raw_wool" src="https://github.com/user-attachments/assets/55a532df-a87e-4937-8031-79c44be5421b" />, which can then be processed further
 
-## Scraping <img width="20" height="20" alt="stone_sword" src="https://github.com/user-attachments/assets/374764b0-1fc6-4d0f-a57f-d3619aa42849" /><img width="20" height="20" alt="stone_axe" src="https://github.com/user-attachments/assets/42b09071-0673-42f3-bfc4-bc3cfd5b1a59" />
+## Washing <img width="24" height="24" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" /><img width="20" height="20" alt="lye_water_bucket - Kopie" src="https://github.com/user-attachments/assets/83bb853e-cceb-463e-862a-a711f1fcfa0e" />
 
-Raw Hide and Pelt must first be placed on a Drying Rack. By interacting with it using a Sword or an Axe, it will be processed into Scraped Hide
+In order to wash 
+Raw Wool <img width="20" height="20" alt="raw_wool" src="https://github.com/user-attachments/assets/55a532df-a87e-4937-8031-79c44be5421b" />
+you have to interact with it on a 
+Lye Water Cauldron <img width="20" height="20" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" />. This will turn your Raw Wool into Wet Wool
 
-## Washing <img width="20" height="20" alt="cauldron" src="https://github.com/user-attachments/assets/99463d02-3639-4cdb-88b0-7eb09d1686b1" /><img width="20" height="20" alt="lye_water_bucket - Kopie" src="https://github.com/user-attachments/assets/83bb853e-cceb-463e-862a-a711f1fcfa0e" />
+## Drying<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" />
 
+Placing the Wet Wool on the 
+Drying Rack<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" /> 
+will begin the drying process. Depending on weather, time, and biome, the hide will gradually dry and become
+Fibered Wool<img width="20" height="20" alt="fibered_wool" src="https://github.com/user-attachments/assets/0d40cedc-d71f-4b25-9534-e45d7c7598a2" />
 
-Scraped Hide then needs to be washed. This is done by interacting with it in a Lye Water Cauldron, which turns it into Wet Hide
-
-## Drying <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/741a22f5-76ab-4359-b1c3-79c956d14950" />
-
-Placing the Wet Hide on the Drying Rack once more will begin the drying process. Depending on weather, time, and biome, the hide will gradually dry and become Leather
+## Brushing <img width="24" height="24" alt="wool_brush" src="https://github.com/user-attachments/assets/b19b5c06-16d6-4bb8-be1f-ae1402be7895" />
+To 
