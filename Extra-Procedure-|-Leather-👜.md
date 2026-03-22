@@ -1,4 +1,4 @@
-Every type of Raw Hide and Raw Pelt can be processed into Leather. To achieve this, follow the steps below
+Every type of [Raw Hide and Raw Pelt](https://github.com/FireI3laze/Extra-Steps-Mod/wiki/Extra-Mob-Drops-🐮) can be processed into Leather. To achieve this, follow the steps below
 
 ## Scraping <img width="20" height="20" alt="stone_sword" src="https://github.com/user-attachments/assets/374764b0-1fc6-4d0f-a57f-d3619aa42849" /><img width="20" height="20" alt="stone_axe" src="https://github.com/user-attachments/assets/42b09071-0673-42f3-bfc4-bc3cfd5b1a59" />
 
