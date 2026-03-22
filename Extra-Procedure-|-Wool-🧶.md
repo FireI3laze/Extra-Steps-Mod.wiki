@@ -49,3 +49,7 @@ Shears<img width="20" height="20" alt="shears" src="https://github.com/user-atta
 at the cost of some durability
 into
 Strings<img width="20" height="20" alt="string" src="https://github.com/user-attachments/assets/c37b1de1-1032-4775-a077-a928192233ab" />
+
+## 
+
+<img width="1133" height="744" alt="image" src="https://github.com/user-attachments/assets/795c96ef-5697-4452-8c13-941e63e192fb" />
