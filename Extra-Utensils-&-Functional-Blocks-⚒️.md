@@ -32,4 +32,4 @@ The basket is used in the final stage of wool processing. Brushed wool can be pl
 
 ## 
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/072828ad-d09a-4fc3-b67f-097595c84bcd" />
+<img width="844" height="475" alt="image" src="https://github.com/user-attachments/assets/072828ad-d09a-4fc3-b67f-097595c84bcd" />
