@@ -18,9 +18,9 @@ The drying rack is used to hang up items allowing them to be scraped, dried and 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/234cd318-c795-431f-8787-12cc88617334" />
 
 
-## Brush <img width="20" height="20" alt="wool_brush" src="https://github.com/user-attachments/assets/b2a9d3e0-49de-47f9-ad6a-368e4d13d160" />
+## Wool Brush <img width="20" height="20" alt="wool_brush" src="https://github.com/user-attachments/assets/b2a9d3e0-49de-47f9-ad6a-368e4d13d160" />
 
-The brush is used to smooth out fibered wool when it is placed on a drying rack. It is crafted using three pieces of bamboo or sugar cane, along with a string and a stick.
+The wool brush is used to smooth out fibered wool when it is placed on a drying rack. It is crafted using three pieces of bamboo or sugar cane, along with a string and a stick.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/23378149-4d1f-4e9b-827e-e09c7e89d711" />
 
