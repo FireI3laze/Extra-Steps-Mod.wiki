@@ -72,7 +72,7 @@ Note: A game restart is required
 // Add new Drying Recipe (You can set Ingredient, Result and Time)
     event.custom({
         type: 'extra_steps:processing',
-        mode: 'washing',
+        mode: 'drying',
         ingredient: { item: 'minecraft:dirt' },
         result: 'minecraft:diamond',
         time: 200 // This is the drying time for every default recipe (v1.0.1)
