@@ -93,7 +93,8 @@ Note: A game restart is required
     });
 ```
 
-### Compressing (NOT WORKING YET, STAY TUNED v1.0.1)
+### Compressing
+(working since v1.1.0)
 - This recipe allows you to add an ingredient and result
 - Requires no time but has to be set nevertheless. Value won't change anything
 
