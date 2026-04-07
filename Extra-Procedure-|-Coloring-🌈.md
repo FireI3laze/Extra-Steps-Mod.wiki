@@ -24,6 +24,7 @@ Dyed Lye Water Cauldron<img width="20" height="20" alt="cauldron" src="https://g
 that contains the 
 color<img width="20" height="20" alt="red_dye" src="https://github.com/user-attachments/assets/7dcf434d-d401-4888-8be2-cb61a3d14472" />
 you mixed.
+Alternatively you can also use an empty glass bottle on the cauldron to get a dye bottle, which can then be used to dye some blocks (JEI recommended)
 
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/2e2f4380-f4fa-4e92-87d6-a42d38753627" />
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/012ae71d-e7e7-4907-931e-32ad0ce02661" />
