@@ -7,6 +7,8 @@ While the whole procedure for Leather and Wool can be quite tedious, I am happy 
 
 - Wool <img width="20" height="20" alt="raw_wool" src="https://github.com/user-attachments/assets/151bad87-a019-4e22-a650-1180a9b3fcc7" /><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c2f0e9af-691b-40fe-91c5-e1ac35c9195f" /><img width="20" height="20" alt="fibered_wool" src="https://github.com/user-attachments/assets/a54ebfb3-7789-4ae1-b277-718fbd000e2f" /><img width="20" height="20" alt="brushed_wool" src="https://github.com/user-attachments/assets/46360903-b6b9-49f5-b135-7b209b0a503e" />(that can then be processed to wool blocks)
 
+- Empty Glass Bottles that can be filled up with dye and then be used to color a variety of blocks
+
 ## How to make and mix Dye <img width="28" height="28" alt="cauldron" src="https://github.com/user-attachments/assets/e81cf713-17c2-4faf-b0c1-7b7d0889657c" /><img width="28" height="28" alt="red_dye" src="https://github.com/user-attachments/assets/7dcf434d-d401-4888-8be2-cb61a3d14472" />
 
 To get started, you again need a 
@@ -24,7 +26,6 @@ Dyed Lye Water Cauldron<img width="20" height="20" alt="cauldron" src="https://g
 that contains the 
 color<img width="20" height="20" alt="red_dye" src="https://github.com/user-attachments/assets/7dcf434d-d401-4888-8be2-cb61a3d14472" />
 you mixed.
-Alternatively you can also use an empty glass bottle on the cauldron to get a dye bottle, which can then be used to dye some blocks (JEI recommended)
 
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/2e2f4380-f4fa-4e92-87d6-a42d38753627" />
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/012ae71d-e7e7-4907-931e-32ad0ce02661" />
