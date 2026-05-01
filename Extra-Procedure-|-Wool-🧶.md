@@ -37,7 +37,7 @@ Finally you can put the acquired
 Brushed Wool<img width="20" height="20" alt="brushed_wool" src="https://github.com/user-attachments/assets/59757fa4-6377-4fe5-b80d-4e80c2d65cf3" />
 into a 
 Basket<img width="20" height="20" alt="basket" src="https://github.com/user-attachments/assets/e3dd3c51-d2f3-43b0-88c1-f949a711afa7" />.
-Jumping on it compresses the content to a Wool Block
+Jumping on it compresses the content to a Wool Block (does not work in creative!)
 
 ## Crafting <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/aa4cc069-78cb-4d28-822a-53accd2f00ec" />
 If you prefer 
