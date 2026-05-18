@@ -170,10 +170,10 @@ In the following I will provide some example code. These example recipe include 
         // 🛠 [Optional] tools (override mode defaults)
         tools: [
           {
-            item: "minecraft:iron_axe"  // you can set items
+            item: "minecraft:stick"  // you can set items
           },
           {
-            tag: "minecraft:swords"     // and item tags
+            tag: "minecraft:axes"     // and item tags
           }
         ],
 
@@ -287,64 +287,6 @@ In the following I will provide some example code. These example recipe include 
     });
 ```
 
-### Mixing
-- Put ingredients in the cauldron and interact with it with a required tool in your main hand for a set amount of times to receive the result
-```
-// A new Mixing Recipe
-    event.custom({
-        // ⚙️ [Required] Default Settings
-        type: 'extra_steps:processing',
-        mode: 'mixing',
-
-        // 🧩 [Required] Inputs
-        ingredients: [                  // allows up to 8 ingredients, requires at least 1 ingredient
-          {
-            item: "minecraft:dirt",     // this is 1/8 ingredients
-          },
-          {
-            tag: "minecraft:logs",     // this is 2/8 ingredients
-            count: 2                   // optional; default is 1
-          }
-        ],
-
-        // 📦 [Required] Output
-        result: {                       // exactly 1 result is required
-          item: "minecraft:diamond",    // this is the 1 result
-          count: 2                      // optional; default is 1
-        },
-
-        // 🔁 [Optional] How often it must be interacted with
-        interaction_count: 2,           // optional; default is 3
-
-        // 💧 Optional water usage
-        water_level_consumption: 2,     // optional; default is 1
-
-        // 🛠 [Optional] tools (override mode defaults)
-        tools: [
-          {
-            item: "minecraft:stick"     // you can set items
-          },
-          {
-            tag: "minecraft:shovels"    // and item tags
-          }
-        ],
-
-        // 🎁 [Optional] Byproducts
-        byproducts: [
-          {
-            item: "minecraft:emerald",    // adds emeralds as by products
-            count: 2,                     // drops 2 items
-            chance: 0.667,                // with a 66.7% chance
-            trigger: "per_interaction"    // after every interaction
-          },
-          {
-            // minimum example for a by product, drops 1 cobblestone with 100% chance upon procedure completion
-            item: "minecraft:cobblestone"
-          }
-        ]
-    });
-```
-
 ### Compressing
 - (working since v1.1.0)
 - Put the ingredient in the basket and jump on it to receive the result
@@ -375,6 +317,64 @@ In the following I will provide some example code. These example recipe include 
             item: "minecraft:emerald",    // adds emeralds as by products
             count: 2,                     // drops 2 items
             chance: 0.667,                // with a 66.7% chance
+          },
+          {
+            // minimum example for a by product, drops 1 cobblestone with 100% chance upon procedure completion
+            item: "minecraft:cobblestone"
+          }
+        ]
+    });
+```
+
+### Mixing
+- Put ingredients in the cauldron and interact with it with a required tool in your main hand for a set amount of times to receive the result
+```
+// A new Mixing Recipe
+    event.custom({
+        // ⚙️ [Required] Default Settings
+        type: 'extra_steps:processing',
+        mode: 'mixing',
+
+        // 🧩 [Required] Inputs
+        ingredients: [                  // allows up to 8 ingredients, requires at least 1 ingredient
+          {
+            item: "minecraft:dirt",     // this is 1/8 ingredients
+          },
+          {
+            tag: "minecraft:logs",     // this is 2/8 ingredients
+            count: 2                   // optional; default is 1
+          }
+        ],
+
+        // 📦 [Required] Output
+        result: {                       // exactly 1 result is required
+          item: "minecraft:diamond",    // this is the 1 result
+          count: 2                      // optional; default is 1
+        },
+
+        // 🔁 [Optional] How often it must be interacted with
+        interaction_count: 2,           // optional; default is 3
+
+        // 💧 [Optional] water usage
+        water_level_consumption: 2,     // optional; default is 1
+
+        // 🛠 [Optional] tools (override mode defaults)
+        tools: [
+          {
+            item: "minecraft:stick"     // you can set items
+          },
+          {
+            tag: "minecraft:shovels"    // and item tags
+          }
+        ],
+
+        // 🎁 [Optional] Byproducts
+        byproducts: [
+          {
+            item: "minecraft:emerald",    // adds emeralds as by products
+            count: 2,                     // drops 2 items
+            chance: 0.667,                // with a 66.7% chance
+            trigger: "per_interaction"    // after every interaction
           },
           {
             // minimum example for a by product, drops 1 cobblestone with 100% chance upon procedure completion
@@ -443,3 +443,4 @@ This is handled like you'd expect in KubeJS. I'll still provide an example since
 // Delete Recipe
     event.remove({output: 'extra_steps:lye_water_bucket'});
 ```
+[example.js](https://github.com/user-attachments/files/27941983/example.js)
