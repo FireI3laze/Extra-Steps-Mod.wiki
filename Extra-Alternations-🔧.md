@@ -291,7 +291,7 @@ In the following I will provide some example code. These example recipe include 
 - (working since v1.1.0)
 - Put the ingredient in the basket and jump on it to receive the result
 ```
-// Adds a new Compressing Recipe (You can set Ingredient and Result)
+// A new Compressing Recipe
     event.custom({
         // ⚙️ [Required] Default Settings
         type: 'extra_steps:processing',
@@ -412,8 +412,7 @@ In the following I will provide some example code. These example recipe include 
 ### Lye Water
 - This recipe allows you to add an ingredient that turns the Water in the cauldron to Lye Water
 - Result is in fact irrelevant, but has to be set
-
-Note: A game restart is required
+- A game restart is required
 
 ```
 // Add Lye Water Ingredient
