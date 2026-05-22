@@ -1,5 +1,3 @@
-# This wiki is already updated for the 1.1.1 Mod Version that hasn't been released yet. Wait a few days until I release the new version to make use of this wiki (18.05.2026)
-
 ## Datapack driven Recipes
 
 I am happy to provide Modpack Developers access to all newly added procedures by this mod, including:
